@@ -32,7 +32,7 @@ print(f"Min/Max intensidad en el volumen: {minI:.3f} / {maxI:.3f}")
 # Normalizar a 0.1 si las intensidades no están en ese rango
 if maxI > 1.0 or minI < 0.0:
     print("Normalizando intensidades a rango 0..1")
-    volumen = (volumen - minI) / (maxI - minI)
+    volumen = (volumen - minI) / (maxI - minI) #normalizo
 
 # --- generar coordenadas y vectores planos ---
 Z, Y, X = np.indices(volumen.shape)
